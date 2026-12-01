@@ -23,7 +23,7 @@
     "@astrojs/markdown-remark": "^7.3.3",
     "@astrojs/starlight": "^0.42.6",
     "astro": "^7.4.0",
-    "parse5": "^8.0.1",
+    "parse5": "^8.1.1",
     "rehype-external-links": "^3.0.0",
     "sass-embedded": "^1.105.2",
     "sharp": "^0.35.5",
