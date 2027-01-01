@@ -26,7 +26,7 @@
     "parse5": "^8.0.1",
     "rehype-external-links": "^3.0.0",
     "sass-embedded": "^1.105.2",
-    "sharp": "^0.35.5",
+    "sharp": "^0.35.6",
     "typescript": "^6.0.3"
   },
   "pnpm": {
